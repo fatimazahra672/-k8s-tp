@@ -2,10 +2,8 @@ api:
   replicas: 1
   image:
     repository: ghcr.io/fatimazahra672/ensah-api
-    tag: "initial"
-
+    tag: "adb1dfc260a51cc682879cde76b7ebc08853f116"
 postgres:
   storage: 1Gi
-
 httproute:
   hostname: dev.localhost
